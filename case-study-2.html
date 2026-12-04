@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coverage verification case study | Ana Scott</title>
+<meta name="description" content="Ana Scott is a senior UX researcher and designer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="index.html" aria-label="Ana Scott, home">
+    <span>Ana Scott<small>Senior UX Researcher &amp; Designer</small></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html#work">Work</a>
+    <a href="index.html#about">About</a>
+    <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+    <a href="mailto:anascottdesigns@gmail.com">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <a class="back" href="index.html#work">Back to all work</a>
+
+  <header class="cs-hero">
+    <p class="kind">Healthcare, insurance</p>
+    <h1>A new healthcare law affecting millions: a complex UX problem and an AI-assisted workshop</h1>
+    <p class="lede">A policy change meant millions of people would need to verify their information to keep their financial assistance. As the UX researcher, I uncovered how people expected the process to work, used an AI-assisted synthesis tool to move faster, and tested the end-to-end experience until every participant understood what to do.</p>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>UX researcher, designer</dd></div>
+      <div><dt>Client</dt><dd>State health insurance marketplace</dd></div>
+      <div><dt>Timeline</dt><dd>About 3 months, including a 4-day workshop</dd></div>
+      <div><dt>Partners</dt><dd>Design, development, marketing and notices teams</dd></div>
+    </dl>
+  </header>
+
+  <figure class="cover-img"><img src="images/cs2-cover.jpg" alt="Three concept mobile screens: a start screen showing the savings at stake, an income question and a summary of what is left to do"></figure>
+
+  <div class="results rose four">
+    <div class="result"><strong>12</strong><span>User interviews with consumers and enrollers, the foundation for the mental model map</span></div>
+    <div class="result"><strong>4 days</strong><span>From research through low- and high-fidelity designs during the workshop</span></div>
+    <div class="result"><strong>~40% → 100%</strong><span>Participants who clearly understood what they needed to do, from the first round of testing to the second</span></div>
+    <div class="result"><strong>60% faster</strong><span>Research synthesis, using an AI-assisted process I helped build</span></div>
+  </div>
+
+  <article class="story">
+    <section>
+      <h2 data-short="Problem">The problem</h2>
+      <p>For years, coverage through this marketplace renewed automatically. When someone enrolled, their plan and financial assistance carried over each year with no action required. Roughly 67 to 70% of enrollees relied on this process.</p>
+      <p>A policy change ended the automatic carryover of financial assistance. People could still be renewed into their health plan, but to keep their financial assistance, they would need to verify key information: household, residency, citizenship or immigration status and income, sometimes with supporting documents.</p>
+      <p>The consequences of missing this step were severe. Without verification, enrollees would lose their financial assistance and face a sudden jump to the full cost of their health insurance premium, along with a real risk of losing coverage for procedural reasons alone. This was a frightening prospect for the many people who relied on the marketplace, since so many of them could not afford such a sudden increase.</p>
+      <p><b>The opportunity:</b> design a process that makes it easy for consumers to confirm their information and keep their financial assistance, one that:</p>
+      <ul class="chips">
+        <li><b>Informs</b> them about the change and what they need to do</li>
+        <li><b>Reminds</b> them at the moments that matter</li>
+        <li><b>Prompts</b> them to confirm their information quickly</li>
+        <li><b>Simplifies</b> making changes</li>
+        <li><b>Reassures</b> them once they’re done</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>My role</h2>
+      <p>I owned research on the project from start to finish:</p>
+      <ul>
+        <li>Interviewed consumers and enrollers about how they expected renewal to work</li>
+        <li>Mapped consumer and enroller mental models against the current system to find where they diverged</li>
+        <li>Turned the findings into opportunity areas and guiding principles for the team</li>
+        <li>Helped build an AI-assisted synthesis process</li>
+        <li>Presented findings at the team’s first AI-assisted workshop</li>
+        <li>Planned and ran two rounds of rapid usability testing across the full experience</li>
+        <li>Partnered with design, development, marketing and notices teams to act on the results</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 data-short="Research">Understanding how people approach renewal</h2>
+      <p class="goal">Research goal: map what consumers and enrollers believe, expect and prepare for around renewal, and compare that with how the process worked at the time and how it would work after the change.</p>
+      <p>I framed the research around the renewal journey, from the first communications people received through the moment they reviewed their information and saw what they’d pay.</p>
+      <div class="jr" role="img" aria-label="The renewal journey: existing communications, making sense of the change and preparing to renew happen before renewal; reviewing and updating information and understanding costs happen during renewal.">
+        <div class="jr-row">
+          <div class="stage gapst" data-gap="0" data-tip="Existing communications: the notices, emails and texts people already received about renewal."><svg viewBox="0 0 44 44" aria-hidden="true"><rect class="s" x="7" y="12" width="30" height="21" rx="3"/><path class="s" d="M8 14 L22 25 L36 14"/></svg>Existing communications</div>
+          <div class="stage gapst" data-gap="1" data-tip="Making sense of the change: understanding what’s different this year and why it matters."><svg viewBox="0 0 44 44" aria-hidden="true"><path class="s" d="M8 10 h28 a3 3 0 0 1 3 3 v15 a3 3 0 0 1 -3 3 h-16 l-7 6 v-6 h-5 a3 3 0 0 1 -3 -3 v-15 a3 3 0 0 1 3 -3z"/><path class="s" d="M18.5 16.5 a3.5 3.5 0 1 1 5 3.2 c-1.2 .6 -1.5 1.3 -1.5 2.6"/><circle cx="22" cy="26" r="1.1" fill="var(--rose)"/></svg>Making sense of the change<span class="gaptag">Gap</span></div>
+          <div class="stage gapst" data-gap="2" data-tip="Preparing to renew: gathering the information and documents they might need."><svg viewBox="0 0 44 44" aria-hidden="true"><rect class="s" x="10" y="8" width="24" height="30" rx="3"/><rect class="s" x="16" y="5" width="12" height="6" rx="2"/><path class="s" d="M15 19 l2 2 l4 -4 M24 19 h5 M15 28 l2 2 l4 -4 M24 28 h5"/></svg>Preparing to renew<span class="gaptag">Gap</span></div>
+          <div class="stage" data-tip="Reviewing and updating information: checking household, residency, status and income."><svg viewBox="0 0 44 44" aria-hidden="true"><rect class="s" x="7" y="8" width="24" height="30" rx="3"/><path class="s" d="M12 16 h14 M12 22 h10 M12 28 h8"/><path class="s" d="M34 18 l4 4 l-11 11 h-4 v-4z"/></svg>Reviewing and updating information</div>
+          <div class="stage" data-tip="Understanding costs: seeing what they’ll pay, with and without financial help."><svg viewBox="0 0 44 44" aria-hidden="true"><path class="s" d="M11 6 h22 v32 l-3.7 -2.5 l-3.6 2.5 l-3.7 -2.5 l-3.7 2.5 l-3.6 -2.5 l-3.7 2.5z"/><path class="s" d="M25 15.5 c-1 -1.3 -5.5 -1.8 -6 .8 c-.6 3 6.6 2 6 5.4 c-.5 2.6 -5 2.2 -6.2 .6 M22 12.5 v2.5 M22 23.5 v2.5 M16 31 h12"/></svg>Understanding costs<span class="gaptag">Gap</span></div>
+        </div>
+        <div class="jr-phase"><span class="before">Before renewal</span><span class="during">During renewal</span></div>
+      </div>
+      <p class="flow-note">The renewal journey we used to structure the research. Hover over or tap a stage for details; the three marked stages are where the biggest gaps appeared.</p>
+    </section>
+
+    <section>
+      <h2>Mental model mapping</h2>
+      <p>To see where expectations and reality would collide, I used mental model mapping. After interviewing 12 consumers and enrollers, I mapped what they expected at each stage of the journey against how the system actually worked. Three stages stood out:</p>
+      <div class="gaps" data-gaps>
+        <div class="gtabs" role="tablist" aria-label="Stages with the biggest gaps"><button class="gt on" type="button" role="tab" aria-selected="true">Making sense of the change</button><button class="gt" type="button" role="tab" aria-selected="false">Preparing to renew</button><button class="gt" type="button" role="tab" aria-selected="false">Understanding costs</button></div>
+        <div class="gpanel">
+          <div class="gp" role="tabpanel">
+            <div class="gc-pair">
+              <div class="gc-exp"><span class="gc-lbl">What people expected</span>“My coverage renews automatically, like it always has.”</div>
+              <span class="gc-ne" aria-hidden="true">≠</span>
+              <div class="gc-real"><span class="gc-lbl">How it actually worked</span>Financial help no longer carries over without verification.</div>
+            </div>
+            <p class="gc-led"><span>This led to</span>Leading with what’s changed and what’s at stake on the very first screen.</p>
+          </div>
+          <div class="gp" role="tabpanel">
+            <div class="gc-pair">
+              <div class="gc-exp"><span class="gc-lbl">What people expected</span>“If something’s needed, I’ll be told exactly what.”</div>
+              <span class="gc-ne" aria-hidden="true">≠</span>
+              <div class="gc-real"><span class="gc-lbl">How it actually worked</span>Some people need documents they may not have on hand.</div>
+            </div>
+            <p class="gc-led"><span>This led to</span>Asking for documents only when they’re needed, with the option to skip and finish later.</p>
+          </div>
+          <div class="gp" role="tabpanel">
+            <div class="gc-pair">
+              <div class="gc-exp"><span class="gc-lbl">What people expected</span>“My monthly cost will stay about the same.”</div>
+              <span class="gc-ne" aria-hidden="true">≠</span>
+              <div class="gc-real"><span class="gc-lbl">How it actually worked</span>Without verification, the premium jumps to full price.</div>
+            </div>
+            <p class="gc-led"><span>This led to</span>Showing the exact monthly savings at risk, and the deadline, up front.</p>
+          </div>
+        </div>
+      </div>
+      <div class="sheet">
+        <svg class="ill" viewBox="0 0 120 120" aria-hidden="true">
+          <rect x="22" y="10" width="76" height="100" rx="4" fill="#fff" stroke="var(--rose)" stroke-width="1.8"/>
+          <path d="M34 26 h52 M34 40 h40 M34 52 h46 M34 64 h34 M34 78 h48 M34 90 h30" stroke="var(--rose)" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+        </svg>
+        <p>From the map, I developed a set of insights and “how might we” statements, then distilled them into opportunity areas and guiding principles. <b>Research you could reach across the table:</b> we printed those on a single sheet and placed one on every table at the workshop. Whatever decision the team was making, and wherever we were in the process, the research was right there to come back to.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-short="AI-assisted workshop">An AI-assisted workshop</h2>
+      <p>The project was the setting for our team’s first AI-assisted workshop. Ahead of it, I built a custom AI-assisted synthesis tool to take on the most manual parts of the work. I gave it Markdown files capturing my own best practices for affinity mapping and coding clusters, and built a custom plugin that turned real participant quotes into sticky notes in FigJam and clustered them. Throughout, I ran systematic researcher checks, reviewing and refining the output so the insights still reflected my own judgment and approach. It cut analysis time by 60%.</p>
+      <p>Developers used AI-assisted workflows to move quickly from concepts to screens. Together, the team went from research to high-fidelity designs in four days.</p>
+      <div class="flow rose">
+        <div>Research findings<small>Presented on day one</small></div>
+        <div>AI-assisted synthesis<small>Clusters, codes, insights</small></div>
+        <div>Low-fidelity flows<small>First iteration</small></div>
+        <div>High-fidelity screens<small>By day four</small></div>
+      </div>
+      <p class="flow-note">How the four days came together.</p>
+    </section>
+
+    <section>
+      <h2 data-short="Testing">Testing the whole experience</h2>
+      <p>Usability testing usually focuses on the screens a team is designing. Here, the portal was only part of the story. Most people would first hear about the change through an email, a text message or a mailed notice, and those were owned by other teams. So I partnered with the marketing and notices teams to prototype each communication, and we tested the experience the way people would actually live it: from the first message they received to a completed verification.</p>
+      <p>I ran two rapid, iterative rounds, testing, refining and testing again, each designed to answer the most important question quickly: did people understand what they were being asked to do?</p>
+      <p>The first round was an unmoderated usability study with 12 participants, split across desktop and mobile. Since most people would receive more than one renewal message, every participant reviewed all three communication entry points. I rotated the order so each message appeared first an equal number of times. That let us judge how well each message worked on its own, and how well they worked together.</p>
+      <p>How each session flowed:</p>
+      <div class="tflow" role="img" aria-label="Flowchart: each participant reviewed three renewal communications (text message, mailed notice and email) in a rotated order, then completed the online verification flow, ending with verification complete and financial assistance kept.">
+        <div class="tcomms">
+          <b>Renewal communications</b>
+          <div class="tmsgs">
+            <div class="tmsg"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect class="s" x="8" y="3" width="12" height="22" rx="2.5"/><path class="s" d="M12 21h4"/></svg>Text message</div>
+            <div class="tmsg"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path class="s" d="M7 3h10l4 4v18H7z M17 3v4h4 M10 12h8 M10 16h8 M10 20h5"/></svg>Mailed notice</div>
+            <div class="tmsg"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect class="s" x="3" y="7" width="22" height="15" rx="2"/><path class="s" d="M3.5 8.5 L14 16 L24.5 8.5"/></svg>Email</div>
+          </div>
+          <div class="trot"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path class="s" d="M21 9a8.5 8.5 0 0 0-15-2.5 M5 3.5v3.5h3.5 M5 17a8.5 8.5 0 0 0 15 2.5 M21 22.5V19h-3.5"/></svg><span>Order rotated across participants, so each message was seen first by 4 of the 12</span></div>
+        </div>
+        <div class="tarrow" aria-hidden="true"><svg width="28" height="16" viewBox="0 0 28 16"><path class="s" d="M2 8h22 M18 2l6 6-6 6"/></svg></div>
+        <div class="tnode"><b>Online verification</b><small>Confirm or update key eligibility information</small></div>
+        <div class="tarrow" aria-hidden="true"><svg width="28" height="16" viewBox="0 0 28 16"><path class="s" d="M2 8h22 M18 2l6 6-6 6"/></svg></div>
+        <div class="tnode end"><b>Verification complete</b><small>Financial assistance kept</small></div>
+      </div>
+      <h3 style="font-weight:500;font-size:17px;margin:32px 0 12px">What round one showed</h3>
+      <p>I mapped every task against success ratings and participant responses. Because the communications and the portal had been built by teams that hadn’t worked together before, the experience lacked continuity, and only about 40% of participants clearly understood what they needed to do. Five recommendations came out of the round:</p>
+      <ul class="findings">
+        <li><b>Make every message stand on its own.</b>People saw the email, text and mailed notice in different orders, and didn’t always read all of them.</li>
+        <li><b>Lead with what’s at stake.</b>Seeing the monthly cost increase was one of the strongest signals of why verification mattered, and participants who noticed it understood the requirements better overall.</li>
+        <li><b>Set clear expectations after an income change.</b>Participants usually reached the right answer, but expected to edit their income immediately after saying it was incorrect.</li>
+        <li><b>Make it obvious when there’s more to do.</b>On the final screen, several participants believed they were finished despite having steps left, a real risk of abandonment.</li>
+        <li><b>Keep what works, but don’t mistake it for clarity.</b>Participants liked the visual design and structure, yet those positive impressions sat alongside low comprehension.</li>
+      </ul>
+      <h3 style="font-weight:500;font-size:17px;margin:32px 0 12px">Round two</h3>
+      <p>Building on those recommendations, we tested two versions of the flow side by side. Synthesizing both pointed to a clear direction: a mobile-first, guided experience. As people confirmed or corrected each piece of information, the flow asked for supporting documents only when they were needed, with the option to skip and return at the end if they couldn’t provide them right away.</p>
+      <p>The round also surfaced what still needed work. Separating review from verification added navigation and confusion, and people struggled to see which actions were still outstanding and how they related to earlier answers. I proposed changes to make outstanding actions unmistakable.</p>
+      <div class="results rose" style="margin-block:24px 8px">
+        <div class="result"><strong>100%</strong><span>Understood the purpose and the financial consequence from the first screen</span></div>
+        <div class="result"><strong>100%</strong><span>Accurately summarized what they needed to do to keep their assistance</span></div>
+        <div class="result"><strong>4.6 / 5</strong><span>Average ease rating, where 5 is the most straightforward experience</span></div>
+      </div>
+      <p>The first screen, the least clear part of round one, became the moment everything clicked.</p>
+    </section>
+
+    <section>
+      <h2 data-short="Design">From findings to design</h2>
+      <p>The research shaped a mobile-first flow that keeps the stakes visible and the next step obvious. These concept screens show the direction.</p>
+      <p class="note">These screens were recreated for this portfolio to protect client confidentiality. The people and figures in them are fictional.</p>
+      <div class="viewer mob" data-viewer>
+        <div class="v-list" role="tablist" aria-label="Findings and the screens they shaped">
+          <button class="v-item is-on" type="button" role="tab" aria-selected="true" data-img="images/cs2-phone-1.png" data-alt="Concept start screen showing the monthly savings at stake, the deadline and the four steps ahead">
+            <span class="v-title">Lead with what’s at stake</span>
+            <span class="v-body"><span class="lbl">What we found</span>Seeing the monthly cost increase was one of the strongest signals of why verification mattered.<span class="lbl">What we designed</span>The savings at stake and the deadline come first, along with a preview of every step and how long it takes.</span>
+          </button>
+          <button class="v-item" type="button" role="tab" aria-selected="false" data-img="images/cs2-phone-2.png" data-alt="Concept income step asking whether household income is still about the same, with Yes and No buttons">
+            <span class="v-title">One question per step</span>
+            <span class="v-body"><span class="lbl">What we found</span>Separating review from verification added extra navigation and confusion.<span class="lbl">What we designed</span>Each step combines reviewing and confirming into a single question, answered with one tap.</span>
+          </button>
+          <button class="v-item" type="button" role="tab" aria-selected="false" data-img="images/cs2-phone-3.png" data-alt="Concept screen offering two ways to confirm a changed income, with an option to skip and finish later">
+            <span class="v-title">Proof only when it’s needed</span>
+            <span class="v-body"><span class="lbl">What we found</span>Participants expected to update their income right after saying it had changed.<span class="lbl">What we designed</span>Saying “No, it’s changed” leads straight to confirming the new income. Documents are only requested when needed, and people can skip and finish at the end.</span>
+          </button>
+          <button class="v-item" type="button" role="tab" aria-selected="false" data-img="images/cs2-phone-4.png" data-alt="Concept summary screen showing one remaining step and that savings are on hold until it is done">
+            <span class="v-title">No false finish</span>
+            <span class="v-body"><span class="lbl">What we found</span>On the final screen, several participants believed they were finished despite having steps left.<span class="lbl">What we designed</span>A clear “1 thing left” list shows what’s outstanding, and that savings are on hold until it’s done.</span>
+          </button>
+        </div>
+        <div class="v-stage">
+          <a class="v-frame" href="images/cs2-phone-1.png" target="_blank" rel="noopener"><img src="images/cs2-phone-1.png" alt="Concept start screen showing the monthly savings at stake, the deadline and the four steps ahead"><span class="v-full">View full screen</span></a>
+          <div class="v-nav"><button class="v-prev" type="button" aria-label="Previous screen"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="v-count" aria-live="polite">1 of 4</span><button class="v-next" type="button" aria-label="Next screen"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+        </div>
+      </div>
+    </section>
+
+    <figure class="quote">
+      <blockquote>
+        <p>Thank you so much for getting the second round of testing going. I know sometimes we wonder if testing again can feel like a waste of time, but we really didn’t waste our time. I love seeing the confirmation of how much improvement we’ve seen from the original testing of the prototype to this, and some of the things we were worried about coming to light with recommendations.</p>
+        <p>This is really good, helpful information to guide us on how we can improve the design and copy to make it more understandable. Thank you so much, Ana.</p>
+      </blockquote>
+      <figcaption><b>Stakeholder feedback</b> after the second round of testing</figcaption>
+    </figure>
+
+    <section>
+      <h2 data-short="Outcome">The outcome</h2>
+      <p>In two lean rounds, comprehension went from about 40% to 100%, and the team had clear evidence that the experience would hold up for the people it mattered most to. The research shaped a mobile-first, guided verification flow and, just as importantly, brought design, development, marketing and notices into the same conversation, so enrollees would encounter one continuous story from the first message to a completed verification.</p>
+    </section>
+
+    <section>
+      <h2>What I took away</h2>
+      <p>This project stayed with me. Through the research I met people from all walks of life. The stakes were never abstract. One participant was a father of several children. He told me that losing his financial assistance would mean he couldn’t feed his kids and could lose his home.</p>
+      <p>That conversation is a reminder of what this work is really for. Here a confusing notice or an unclear screen isn’t a minor usability issue. It can decide whether a family keeps the support it depends on.</p>
+    </section>
+  </article>
+
+  <section class="next">
+    <h2 style="font-weight:400;font-size:22px;color:var(--soft);margin:0 0 24px">Previous case study</h2>
+    <a class="case" href="case-study-1.html">
+      <div class="pic zoom"><img src="images/cs1-login-zoom.jpg" alt="Concept sign-in screen for the licensing and certification portal" loading="lazy"></div>
+      <div class="body">
+        <p class="kind">Healthcare, behavioral health licensing and certification</p>
+        <h3>Turning a complex, paper-based licensing system into a statewide portal for opening treatment centers</h3>
+        <p class="sum">Opening treatment centers required providers and government healthcare analysts to navigate a lengthy, paper-based licensing and certification process. As research lead and a designer on the digital portal that replaced it, I developed a systems-based approach and framework that cut time to production by 73%.</p>
+        <dl class="meta">
+          <dt>Role</dt><dd>UX research lead, designer</dd>
+          <dt>Client</dt><dd>State healthcare department</dd>
+        </dl>
+        <span class="btn ghost">Read case study</span>
+      </div>
+    </a>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <nav aria-label="Contact">
+    <a href="mailto:anascottdesigns@gmail.com">anascottdesigns@gmail.com</a>
+    <a href="https://www.linkedin.com/in/anascottdesigns/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+  </nav>
+  <span>© 2026 Ana Scott</span>
+</footer>
+
+<script src="viewer.js"></script>
+<script src="site.js"></script>
+<script src="cursor.js"></script>
+</body>
+</html>
