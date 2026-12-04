@@ -525,3 +525,5 @@ html { scroll-padding-top: 84px; }
 .gp[hidden] { display: none; }
 .stage[data-gap] { cursor: pointer; }
 .sheet p b { font-weight: 500; }
+.case .meta { grid-template-columns: auto 1fr; }
+.case .meta dd { margin-right: 0; }
